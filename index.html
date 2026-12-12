@@ -1178,7 +1178,18 @@
 
         .hidden-mobile { display: inline; }
         @media (max-width: 700px) { .hidden-mobile { display: none; } }
-    </style>
+    
+/* Parent-centred visual refresh */
+:root{--cream:#fcfaf5;--text:#203a2e;--text-light:#46584c;--text-soft:#58675b;--line-soft:#e1e6db}
+body{font-size:16px;background:var(--cream)}
+.container{max-width:1240px;padding-inline:32px}
+nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
+.hero{padding:64px 0 56px;background:radial-gradient(ellipse at 80% 30%,#e4eee0,transparent 65%),#fcfaf5}
+.hero-grid{grid-template-columns:1.05fr .95fr;gap:64px}.hero-content .koodal-word{font-size:clamp(2.6rem,5vw,4.5rem);line-height:1.04;color:#244638}.hero-content .description{max-width:55ch}.hero-content .mission-line{font-family:var(--font-body);font-style:normal;font-size:1.05rem;line-height:1.7}.hero-illustration-frame{animation:none;max-width:540px;border-radius:36px}.hero-illustration::before{display:none}.hero-note{color:#46584c}.section{padding:56px 0}.section-tight{padding:44px 0}.section-header{margin-bottom:28px}.reveal{opacity:1;transform:none}.product-block{gap:40px}.product-block.premium-panel{background:#edf3e9;border-color:#d7e2d4}.p-frame-gold{background:#f8faf4}.p-cta.primary{background:#244638;box-shadow:var(--shadow-sage)}.p-footnote{color:#46584c}.progress-band{padding:38px 0}.guide-section{background:#f0f4eb}.guide-layout{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;max-width:1050px;margin:auto}.guide-tabs{display:grid;gap:10px;margin:20px 0}.guide-tab{display:flex;align-items:center;gap:14px;text-align:left;padding:15px 18px;background:#fff;border:1px solid #d5e0d2;border-radius:16px;color:#244638;font:600 1rem var(--font-body);cursor:pointer;min-height:52px}.guide-tab[aria-pressed=true]{background:#244638;color:white;border-color:#244638}.guide-tab span{font-size:.75rem;opacity:.85}.guide-phone{max-width:480px;margin:auto;background:#202a25;border:3px solid #526257;border-radius:34px;padding:12px;box-shadow:0 24px 48px #203a2e29}.guide-screen{background:#f5f1e4;border-radius:23px;overflow:hidden}.guide-slide{margin:0}.guide-slide img{width:100%;height:auto;display:block}.guide-controls{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:16px}.guide-controls button{border:1px solid #b8c9b6;background:white;border-radius:50%;width:48px;height:48px;font-size:24px;color:#244638;cursor:pointer}.guide-count{font-size:.9rem;font-weight:600}.guide-caption{margin-top:12px;font-size:.9rem;text-align:center}.guide-note{font-size:.85rem;color:#46584c;margin-top:16px}.guide-open{display:inline-block;text-decoration:underline;text-underline-offset:4px;margin-top:12px;font-weight:600}.guide-title{font-size:1.55rem;margin-bottom:8px}.guide-detail{min-height:70px}.guide-slide[hidden]{display:none}.guide-slide a{display:block}.guide-slide a:focus-visible{outline-offset:-4px}.guide-intro{max-width:48ch}.guide-section .section-header{max-width:740px}.guide-kicker{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:#48644c;margin-bottom:12px}.guide-phone:before{content:'';display:block;width:62px;height:5px;border-radius:5px;background:#718078;margin:0 auto 9px}.guide-phone:after{content:'';display:block;width:80px;height:4px;border-radius:5px;background:#718078;margin:9px auto 0}.hero .btn-secondary{border-color:#8da28e}.hero .hero-actions{gap:12px}.guide-slide img{aspect-ratio:1;object-fit:contain}
+@media(max-width:820px){.container{padding-inline:20px}.hero{padding:38px 0}.hero-grid,.guide-layout{grid-template-columns:1fr;gap:28px}.hero-content .koodal-word{font-size:clamp(2.5rem,8vw,3.6rem)}.hero-illustration-frame{max-width:440px}.guide-phone{max-width:460px}.guide-tabs{grid-template-columns:1fr 1fr}.guide-tab{font-size:.85rem;padding:12px;gap:8px}.guide-detail{min-height:0}.section{padding:40px 0}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions a{justify-content:center}.nav-links{gap:22px}.guide-intro{max-width:none}}
+@media print{.guide-phone{box-shadow:none}.guide-controls,.guide-tabs{display:none}.guide-layout{display:block}.guide-phone{max-width:360px}.guide-slide[hidden]{display:none}}
+
+</style>
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to main content</a>
@@ -1203,6 +1214,7 @@
             <div class="nav-links" id="navLinks" role="menubar">
                 <a href="#products" role="menuitem">Products</a>
                 <a href="#resources" role="menuitem">Resources</a>
+                <a href="#parent-guides" role="menuitem">Parent Guides</a>
                 <a href="#research" role="menuitem">Research</a>
                 <a href="#philosophy" role="menuitem">Our Story</a>
                 <a href="#about" role="menuitem">About</a>
@@ -1226,25 +1238,14 @@
             <div class="hero-grid">
                 <div class="hero-content">
                     <div class="studio-label">KOODAL STUDIO</div>
-                    <h1 class="koodal-word">Where people<br /><em>come together.</em></h1>
-                    <div class="mission-line">
-                        Simple, private tools <span class="gold">made for families</span><br class="hidden-mobile" />
-                        who just want to hold onto the good moments.
-                    </div>
-                    <p class="description">
-                        Most of family life happens in the small, in-between moments — not in
-                        appointments or formal settings. We're a small studio built around that
-                        idea: quiet, privacy-first tools that help you notice what's good.
-                        <br /><br />
-                        Start free with <strong>Small Moments of Joy</strong>, a printable companion
-                        you can use today. If you prefer to write on your device, <strong>Parent Companion</strong>
-                        is our offline app, built for a quiet daily reflection.
-                    </p>
+                    <h1 class="koodal-word">Every child is different.<br /><em>Every family matters.</em></h1>
+                    <div class="mission-line">A welcoming space for parents and caregivers navigating autism and everyday developmental challenges.</div>
+                    <p class="description">Some days bring questions. Others bring small moments of joy. Explore practical visual guides, and find a quiet space to reflect with our free Parent Companion and printable journal.</p>
                     <div class="hero-actions">
                         <a href="https://koodal.gumroad.com/l/parent-companion" target="_blank" rel="noopener" class="btn-primary">Start Free<svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                         <a href="https://koodal.gumroad.com/l/parent-companion" target="_blank" rel="noopener" class="btn-secondary">Get Parent Companion — Free</a>
                     </div>
-                    <p class="hero-note">Both companions are free. Contributions are always optional.</p>
+                    <p class="hero-note">Choose $0 for the complete package, or contribute any amount. No obligation.</p><a class="guide-open" href="#parent-guides">Explore visual guides for parents ↓</a>
                 </div>
 
                 <div class="hero-illustration reveal">
@@ -1271,6 +1272,7 @@
     <!-- ================================================================
     PRODUCTS
     ================================================================ -->
+    <section class="section guide-section" id="parent-guides" aria-labelledby="guides-heading"><div class="container"><div class="section-header"><div class="guide-kicker">Understand · Connect · Support</div><h2 id="guides-heading">Everyday questions. <span class="gold">Gentle guidance.</span></h2><p>Explore visual resources at your own pace.</p></div><div class="guide-layout"><div><p class="guide-intro">Communication, movement and everyday caregiving can raise many questions. Choose a topic that matters to your family.</p><div class="guide-tabs" aria-label="Choose a guide"><button type="button" class="guide-tab" data-guide="0" aria-pressed="true"><span>01</span>Response to name</button><button type="button" class="guide-tab" data-guide="1" aria-pressed="false"><span>02</span>Echolalia</button><button type="button" class="guide-tab" data-guide="2" aria-pressed="false"><span>03</span>Stimming</button><button type="button" class="guide-tab" data-guide="3" aria-pressed="false"><span>04</span>Parent Companion</button></div><div class="guide-detail" aria-live="polite"><h3 class="guide-title" id="guide-title">When I call, why doesn’t my child respond?</h3><p id="guide-description">Pause, connect and give your child time. A response does not have to mean eye contact.</p></div><a class="guide-open" id="guide-open" href="image/guide-response.webp" target="_blank" rel="noopener">Open full-size leaflet ↗</a><p class="guide-note">General educational illustrations, not individual clinical advice. Research references printed on the supplied leaflets have not yet been independently verified. Further reviewed resources are planned.</p></div><div><div class="guide-phone"><div class="guide-screen" id="guide-screen" aria-label="Visual guide slideshow"><figure class="guide-slide"  data-title="When I call, why doesn’t my child respond?" data-description="Pause, connect and give your child time. A response does not have to mean eye contact."><a href="image/guide-response.webp" target="_blank" rel="noopener" aria-label="Open full-size Response to name poster"><img src="image/guide-response.webp" width="1080" height="1080" alt="When I call, why doesn’t my child respond? — Koodal Studio visual guide" loading="lazy"></a></figure><figure class="guide-slide" hidden data-title="Listen beyond repeated words" data-description="Repeated words may have a communicative purpose. Listen, look for meaning and allow time."><a href="image/guide-echolalia.webp" target="_blank" rel="noopener" aria-label="Open full-size Echolalia poster"><img src="image/guide-echolalia.webp" width="1080" height="1080" alt="Listen beyond repeated words — Koodal Studio visual guide" loading="lazy"></a></figure><figure class="guide-slide" hidden data-title="Why does my child keep swinging?" data-description="Observe the movement, understand the need and allow safe, enjoyable activity."><a href="image/guide-stimming.webp" target="_blank" rel="noopener" aria-label="Open full-size Stimming poster"><img src="image/guide-stimming.webp" width="1080" height="1080" alt="Why does my child keep swinging? — Koodal Studio visual guide" loading="lazy"></a></figure><figure class="guide-slide" hidden data-title="A quiet space for you" data-description="A free private journal for everyday reflection, with optional contributions."><a href="image/guide-companion.webp" target="_blank" rel="noopener" aria-label="Open full-size Parent Companion poster"><img src="image/guide-companion.webp" width="1080" height="1080" alt="A quiet space for you — Koodal Studio visual guide" loading="lazy"></a></figure></div></div><div class="guide-controls"><button type="button" id="guide-prev" aria-label="Previous guide">‹</button><span class="guide-count" id="guide-count" aria-live="polite">1 / 4</span><button type="button" id="guide-next" aria-label="Next guide">›</button></div><p class="guide-caption">Swipe or use the arrows · Tap the leaflet to enlarge</p></div></div></div></section>
     <section class="section section-alt" id="products">
         <div class="container">
             <div class="section-header reveal">
@@ -2018,5 +2020,6 @@
             console.log('%c Where People Come Together. ', 'color:#6C6A60; font-size:13px; font-style:italic;');
         })();
     </script>
+<script>(function(){const screen=document.getElementById('guide-screen'),slides=[...screen.querySelectorAll('.guide-slide')],tabs=[...document.querySelectorAll('.guide-tab')];let current=0,start=null;function show(n){current=(n+slides.length)%slides.length;slides.forEach((el,i)=>el.hidden=i!==current);tabs.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===current)));document.getElementById('guide-title').textContent=slides[current].dataset.title;document.getElementById('guide-description').textContent=slides[current].dataset.description;document.getElementById('guide-count').textContent=(current+1)+' / '+slides.length;document.getElementById('guide-open').href=slides[current].querySelector('a').getAttribute('href');}tabs.forEach((el,i)=>el.addEventListener('click',()=>show(i)));document.getElementById('guide-prev').addEventListener('click',()=>show(current-1));document.getElementById('guide-next').addEventListener('click',()=>show(current+1));screen.addEventListener('touchstart',e=>{start=e.changedTouches[0].clientX},{passive:true});screen.addEventListener('touchend',e=>{if(start!==null){const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)show(current+(dx<0?1:-1));start=null;}},{passive:true});screen.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1));slides[current].querySelector('a').focus();}});})();</script>
 </body>
 </html>
