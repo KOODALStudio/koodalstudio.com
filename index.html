@@ -7,6 +7,7 @@
     <title>KOODAL STUDIO — Quiet, private digital companions for families</title>
     <meta name="description" content="KOODAL STUDIO is a human-centred design studio creating quiet, compassionate, privacy-first digital companions that help people come together. Start free with Small Moments of Joy, or explore Parent Companion." />
     <meta name="theme-color" content="#FBF8F2" />
+    <meta name="referrer" content="strict-origin" />
     <link rel="icon" type="image/png" href="image/favicon.png" />
     <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
 
@@ -1211,7 +1212,41 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
 @media(max-width:820px){.drawing-feature{padding:30px 0}.drawing-card{grid-template-columns:1fr;gap:22px;padding:20px}.drawing-cover{max-width:620px;margin:0 auto}.drawing-copy h2{font-size:clamp(1.9rem,6vw,2.5rem)}}
 @media(max-width:560px){.drawing-card{padding:15px;border-radius:20px;gap:18px}.drawing-cover{border-radius:12px}.drawing-cta{width:100%}.drawing-hero-link{margin-left:0;display:block}.drawing-facts{gap:6px}.drawing-facts li{font-size:.78rem}}
 
-</style>
+
+        /* Optional website analytics — independent from Parent Companion. */
+        #analytics-panel[hidden], #analytics-settings[hidden] { display:none !important; }
+        #analytics-panel {
+            position:fixed; bottom: max(16px, env(safe-area-inset-bottom)); right: max(16px, env(safe-area-inset-right));
+            width:min(420px, calc(100% - 32px)); z-index:1100;
+            background:#FFFEFC; border:1px solid var(--line); border-radius:18px;
+            padding:18px 20px; box-shadow:0 12px 40px rgba(23,40,31,.18);
+            color:var(--text); font-size:.9rem; line-height:1.55;
+            max-height:calc(100dvh - 32px); overflow:auto;
+        }
+        #analytics-panel h2 { font-family:inherit; font-size:1.06rem; font-weight:700; color:var(--koodal-green); margin:0 0 7px; }
+        #analytics-panel p { margin:0 0 10px; color:var(--text-light); }
+        #analytics-panel a, #privacy-policy a { color:var(--koodal-green); text-decoration:underline; text-underline-offset:3px; }
+        .analytics-actions { display:flex; gap:10px; flex-wrap:wrap; }
+        .analytics-choice {
+            flex:1 1 140px; min-height:44px; padding:9px 12px; border:1px solid var(--koodal-green);
+            border-radius:12px; background:var(--koodal-green); color:white; font:inherit;
+            font-weight:650; cursor:pointer; text-align:center;
+        }
+        .analytics-choice:hover { background:var(--koodal-green-dark); }
+        .analytics-choice:focus-visible, #analytics-settings:focus-visible, #privacy-settings-inline:focus-visible {
+            outline:3px solid var(--gold); outline-offset:3px;
+        }
+        #analytics-status { margin:0 0 10px; font-size:.8rem; }
+        #analytics-settings { appearance:none; background:none; border:0; padding:0; cursor:pointer; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:3px; }
+        #privacy-policy .privacy-copy { max-width:840px; margin:auto; color:var(--text-light); line-height:1.75; }
+        #privacy-policy h2 { color:var(--koodal-green); margin:0 0 16px; font-size:clamp(1.6rem,3vw,2rem); }
+        #privacy-policy h3 { font-family:inherit; color:var(--koodal-green); font-size:1rem; margin:16px 0 5px; }
+        #privacy-policy p { margin:0 0 10px; }
+        #privacy-settings-inline { border:1px solid var(--koodal-green); color:var(--koodal-green); border-radius:10px; padding:9px 14px; background:transparent; font:inherit; font-weight:600; cursor:pointer; }
+        @media(max-width:480px) { #analytics-panel { padding:14px 16px; font-size:.85rem; } .analytics-actions { gap:8px; } .analytics-choice { flex-basis:125px; } }
+        @media print { #analytics-panel, #analytics-settings, #privacy-settings-inline { display:none !important; } }
+
+    </style>
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to main content</a>
@@ -1959,6 +1994,21 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
     <!-- ================================================================
     FOOTER
     ================================================================ -->
+
+    <section class="section section-tight section-alt" id="privacy-policy" aria-labelledby="privacy-heading">
+        <div class="container privacy-copy">
+            <h2 id="privacy-heading">Website privacy</h2>
+            <p>We want families to feel comfortable using Koodal Studio. You can read all our public resources without accepting optional analytics.</p>
+            <h3>Optional website analytics</h3>
+            <p>With your permission, Google Analytics helps us understand how people find and use this public homepage. It processes information such as browser and device details, approximate location, visits and interactions, and may use cookies to recognise returning browsers. We record general clicks to our Gumroad resources, not the content of your reflections or which condition a child may have. Our analytics code is configured without advertising personalisation or Google Signals.</p>
+            <p>Your choice is stored in your browser for up to six months. You can change it at any time. Declining or withdrawing permission stops future analytics from this page; it does not remove data previously received by Google. Review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for more information.</p>
+            <button id="privacy-settings-inline" type="button" hidden>Change analytics preference</button>
+            <h3>Parent Companion and external services</h3>
+            <p>This analytics code is only included on our public homepage, not inside the Parent Companion reflection tool. Reflections are kept on your device. Gumroad handles downloads and payments under its own privacy arrangements. This public website is hosted through GitHub Pages and uses Google Fonts; those services may receive ordinary technical request information independently of your analytics choice.</p>
+            <p>If you contact us by email, your message and email address are used to respond to your enquiry. Please avoid sending identifiable or sensitive information about a child. For privacy questions, contact <a href="mailto:hellokoodalstudio@gmail.com">hellokoodalstudio@gmail.com</a>.</p>
+        </div>
+    </section>
+
     <footer>
         <div class="container">
             <div class="brand">
@@ -2000,7 +2050,8 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
 
             <div class="bottom">
                 <div class="legal">
-                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="#privacy-policy">Privacy Policy</a>
+                    <button type="button" id="analytics-settings" hidden>Analytics settings</button>
                     <a href="terms-of-use.html">Terms of Use</a>
                     <a href="#disclaimer">Medical Disclaimer</a>
                 </div>
@@ -2110,5 +2161,171 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
         })();
     </script>
 <script>(function(){const screen=document.getElementById('guide-screen'),slides=[...screen.querySelectorAll('.guide-slide')],tabs=[...document.querySelectorAll('.guide-tab')];let current=0,start=null;function show(n){current=(n+slides.length)%slides.length;slides.forEach((el,i)=>el.hidden=i!==current);tabs.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===current)));document.getElementById('guide-title').textContent=slides[current].dataset.title;document.getElementById('guide-description').textContent=slides[current].dataset.description;document.getElementById('guide-count').textContent=(current+1)+' / '+slides.length;document.getElementById('guide-open').href=slides[current].querySelector('a').getAttribute('href');}tabs.forEach((el,i)=>el.addEventListener('click',()=>show(i)));document.getElementById('guide-prev').addEventListener('click',()=>show(current-1));document.getElementById('guide-next').addEventListener('click',()=>show(current+1));screen.addEventListener('touchstart',e=>{start=e.changedTouches[0].clientX},{passive:true});screen.addEventListener('touchend',e=>{if(start!==null){const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)show(current+(dx<0?1:-1));start=null;}},{passive:true});screen.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1));slides[current].querySelector('a').focus();}});})();</script>
+
+    <aside id="analytics-panel" aria-labelledby="analytics-title" aria-describedby="analytics-description" hidden>
+        <h2 id="analytics-title" tabindex="-1">Help us improve Koodal Studio</h2>
+        <p id="analytics-description">May we use optional Google Analytics to understand visits to this public website? It may use cookies and process device and usage information. Your private reflections are not part of this tracking.</p>
+        <p><a href="#privacy-policy" id="analytics-policy-link">Read our privacy information</a></p>
+        <p id="analytics-status" role="status" hidden></p>
+        <div class="analytics-actions">
+            <button type="button" class="analytics-choice" id="analytics-accept">Allow analytics</button>
+            <button type="button" class="analytics-choice" id="analytics-decline">Decline analytics</button>
+        </div>
+    </aside>
+
+<script>
+(function () {
+    'use strict';
+    const id = 'G-Y1658G3PTJ';
+    const key = 'koodal_analytics_preference_v1';
+    const expiry = 180 * 24 * 60 * 60 * 1000;
+    const disabled = 'ga-disable-' + id;
+    const panel = document.getElementById('analytics-panel');
+    const status = document.getElementById('analytics-status');
+    const settings = document.getElementById('analytics-settings');
+    const inline = document.getElementById('privacy-settings-inline');
+    let choice = null, started = false, opener = null;
+    // Only the public homepage of the production website is eligible.
+    const publicPage = location.protocol === 'https:' &&
+        ['koodalstudio.com', 'www.koodalstudio.com'].includes(location.hostname) &&
+        ['/', '/index.html'].includes(location.pathname);
+    window[disabled] = true;
+    const consent = (value) => ({
+        analytics_storage: value, ad_storage: 'denied',
+        ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    function readChoice() {
+        try {
+            const record = JSON.parse(localStorage.getItem(key) || 'null');
+            if (record && ['allow','decline'].includes(record.choice) &&
+                typeof record.at === 'number' && Date.now() - record.at >= 0 &&
+                Date.now() - record.at < expiry) return record.choice;
+        } catch (_) {}
+        return null;
+    }
+    function saveChoice(value) {
+        try {
+            localStorage.removeItem(key);
+            localStorage.setItem(key, JSON.stringify({choice:value,at:Date.now()}));
+            return true;
+        } catch (_) { return false; }
+    }
+    function clearAnalyticsCookies() {
+        // Remove first-party GA cookies only, not any application data.
+        const names = document.cookie.split(';').map(c => c.trim().split('=')[0])
+            .filter(n => n === '_ga' || n.startsWith('_ga_') || n === '_gid' || n === '_gat' || n.startsWith('_gat_'));
+        names.forEach(name => {
+            const expired = name + '=; Max-Age=0; Path=/; SameSite=Lax; Secure';
+            document.cookie = expired;
+            document.cookie = expired + '; Domain=koodalstudio.com';
+            document.cookie = expired + '; Domain=' + location.hostname;
+        });
+    }
+    function sourceOrigin() {
+        // Preserve only broad, recognised referral sources; never the referral path or query.
+        try {
+            const u = new URL(document.referrer);
+            const h = u.hostname.toLowerCase();
+            if (['google.com','google.lk','bing.com','facebook.com','instagram.com',
+                'linkedin.com','pinterest.com','youtube.com','t.co','x.com','duckduckgo.com']
+                .some(base => h === base || h.endsWith('.' + base))) return u.origin + '/';
+        } catch (_) {}
+        return '';
+    }
+    function activate() {
+        if (!publicPage || choice !== 'allow' || started) return;
+        started = true;
+        window[disabled] = false;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('consent', 'default', consent('denied'));
+        window.gtag('consent', 'update', consent('granted'));
+        window.gtag('js', new Date());
+        window.gtag('config', id, {
+            send_page_view: false,
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false,
+            cookie_expires: 15552000,
+            page_location: 'https://koodalstudio.com/',
+            page_title: 'Koodal Studio',
+            page_referrer: sourceOrigin(),
+            // Suppress campaign parameters from arbitrary URL queries.
+            campaign_id: '', campaign_name: '', campaign_source: '',
+            campaign_medium: '', campaign_term: '', campaign_content: ''
+        });
+        window.gtag('event', 'page_view', {send_to:id});
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+        tag.referrerPolicy = 'strict-origin';
+        document.head.appendChild(tag);
+    }
+    function show(trigger) {
+        opener = trigger || null;
+        status.hidden = !choice;
+        status.textContent = choice === 'allow' ? 'Current preference: analytics allowed.' :
+            choice === 'decline' ? 'Current preference: analytics declined.' : '';
+        panel.hidden = false;
+        if (trigger) document.getElementById('analytics-title').focus();
+    }
+    function dismiss() {
+        panel.hidden = true;
+        if (opener) opener.focus();
+        opener = null;
+    }
+    function select(value) {
+        const wasStarted = started;
+        choice = value;
+        const persisted = saveChoice(value);
+        if (value === 'allow') {
+            if (wasStarted && window[disabled]) {
+                // Reset the tag cleanly when consent is granted again.
+                if (persisted) { location.reload(); return; }
+                status.hidden = false;
+                status.textContent = 'Your browser could not save the preference. Analytics remains off until you reopen the page.';
+                return;
+            }
+            activate();
+        } else {
+            window[disabled] = true;
+            clearAnalyticsCookies();
+            // On withdrawal, stop the previously loaded tag and reset this page.
+            if (wasStarted && persisted) { location.reload(); return; }
+        }
+        dismiss();
+    }
+    if (!publicPage) return;
+    choice = readChoice();
+    settings.hidden = false;
+    inline.hidden = false;
+    settings.addEventListener('click', () => show(settings));
+    inline.addEventListener('click', () => show(inline));
+    document.getElementById('analytics-accept').addEventListener('click', () => select('allow'));
+    document.getElementById('analytics-decline').addEventListener('click', () => select('decline'));
+    document.getElementById('analytics-policy-link').addEventListener('click', dismiss);
+    // Count only general referrals to the resource store. Never send link URLs,
+    // titles, search queries, text entered by a visitor or health-related labels.
+    function countResource(event) {
+        if (choice !== 'allow' || !started || window[disabled]) return;
+        if (event.type === 'auxclick' && event.button !== 1) return;
+        const a = event.target.closest && event.target.closest('a[href]');
+        if (!a) return;
+        try {
+            const u = new URL(a.href);
+            if (u.origin === 'https://koodal.gumroad.com' && u.pathname.startsWith('/l/')) {
+                window.gtag('event','resource_link_click',{send_to:id});
+            }
+        } catch (_) {}
+    }
+    document.addEventListener('click', countResource);
+    document.addEventListener('auxclick', countResource);
+    if (choice === 'allow') activate();
+    else {
+        clearAnalyticsCookies();
+        if (!choice) show();
+    }
+})();
+</script>
+
 </body>
 </html>
