@@ -1213,39 +1213,66 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
 @media(max-width:560px){.drawing-card{padding:15px;border-radius:20px;gap:18px}.drawing-cover{border-radius:12px}.drawing-cta{width:100%}.drawing-hero-link{margin-left:0;display:block}.drawing-facts{gap:6px}.drawing-facts li{font-size:.78rem}}
 
 
-        /* Optional website analytics — independent from Parent Companion. */
-        #analytics-panel[hidden], #analytics-settings[hidden] { display:none !important; }
+        /* Compact privacy controls — no additional homepage section. */
+        #analytics-panel[hidden], #analytics-settings[hidden], #privacy-settings-inline[hidden] { display:none !important; }
         #analytics-panel {
-            position:fixed; bottom: max(16px, env(safe-area-inset-bottom)); right: max(16px, env(safe-area-inset-right));
-            width:min(420px, calc(100% - 32px)); z-index:1100;
+            position:fixed; bottom:max(16px, env(safe-area-inset-bottom)); right:max(16px, env(safe-area-inset-right));
+            width:min(400px, calc(100% - 32px)); z-index:1100;
             background:#FFFEFC; border:1px solid var(--line); border-radius:18px;
-            padding:18px 20px; box-shadow:0 12px 40px rgba(23,40,31,.18);
-            color:var(--text); font-size:.9rem; line-height:1.55;
+            padding:18px; box-shadow:0 12px 40px rgba(23,40,31,.15);
+            color:var(--text); font-size:.86rem; line-height:1.5;
             max-height:calc(100dvh - 32px); overflow:auto;
         }
-        #analytics-panel h2 { font-family:inherit; font-size:1.06rem; font-weight:700; color:var(--koodal-green); margin:0 0 7px; }
+        #analytics-panel h2 { font-family:inherit; font-size:1rem; font-weight:700; color:var(--koodal-green); margin:0 0 6px; }
         #analytics-panel p { margin:0 0 10px; color:var(--text-light); }
-        #analytics-panel a, #privacy-policy a { color:var(--koodal-green); text-decoration:underline; text-underline-offset:3px; }
-        .analytics-actions { display:flex; gap:10px; flex-wrap:wrap; }
+        .privacy-glyph { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; flex:none; border-radius:10px; background:var(--koodal-sage); color:var(--koodal-green); }
+        .privacy-glyph svg { width:16px; height:16px; }
+        .analytics-heading { display:flex; align-items:center; gap:9px; margin:0 0 8px; }
+        #analytics-panel .analytics-heading h2 { margin:0; }
+        .analytics-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
         .analytics-choice {
-            flex:1 1 140px; min-height:44px; padding:9px 12px; border:1px solid var(--koodal-green);
-            border-radius:12px; background:var(--koodal-green); color:white; font:inherit;
+            min-height:44px; padding:9px 8px; border:1px solid var(--koodal-green);
+            border-radius:10px; background:var(--koodal-green); color:white; font:inherit;
             font-weight:650; cursor:pointer; text-align:center;
         }
         .analytics-choice:hover { background:var(--koodal-green-dark); }
-        .analytics-choice:focus-visible, #analytics-settings:focus-visible, #privacy-settings-inline:focus-visible {
+        .analytics-choice:focus-visible, .privacy-link:focus-visible, #privacy-close:focus-visible, #privacy-settings-inline:focus-visible {
             outline:3px solid var(--gold); outline-offset:3px;
         }
-        #analytics-status { margin:0 0 10px; font-size:.8rem; }
-        #analytics-settings { appearance:none; background:none; border:0; padding:0; cursor:pointer; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:3px; }
-        #privacy-policy .privacy-copy { max-width:840px; margin:auto; color:var(--text-light); line-height:1.75; }
-        #privacy-policy h2 { color:var(--koodal-green); margin:0 0 16px; font-size:clamp(1.6rem,3vw,2rem); }
-        #privacy-policy h3 { font-family:inherit; color:var(--koodal-green); font-size:1rem; margin:16px 0 5px; }
+        #analytics-status { margin:0 0 8px; font-size:.8rem; }
+        .privacy-link { appearance:none; background:none; border:0; padding:0; cursor:pointer; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:3px; }
+        footer .bottom .legal .privacy-link { font-size:.82rem; color:rgba(255,255,255,.6); text-decoration:none; transition:color .25s var(--ease); }
+        footer .bottom .legal .privacy-link:hover { color:var(--gold-light); }
+        #analytics-policy-link, #privacy-policy a { color:var(--koodal-green); text-decoration:underline; text-underline-offset:3px; }
+        #analytics-panel .analytics-detail { margin:10px 0 0; font-size:.78rem; }
+        body:has(#privacy-policy[open]) { overflow:hidden; }
+        #privacy-policy:not([open]) { display:none; }
+        #privacy-policy {
+            position:fixed; inset:0; margin:auto; width:min(620px, calc(100% - 32px)); max-width:none;
+            max-height: min(780px, calc(100dvh - 48px)); padding:0; overflow:auto;
+            border:1px solid var(--line); border-radius:22px; background:#FFFEFC; color:var(--text);
+            box-shadow:0 24px 80px rgba(23,40,31,.22); overscroll-behavior:contain;
+        }
+        #privacy-policy::backdrop { background:rgba(23,40,31,.42); }
+        #privacy-policy .privacy-header {
+            position:sticky; top:0; z-index:1; display:flex; gap:12px; align-items:center; justify-content:space-between;
+            padding:20px 24px; border-bottom:1px solid var(--line); background:#FFFEFC;
+        }
+        #privacy-policy .privacy-header h2 { margin:0; color:var(--koodal-green); font-size:clamp(1.25rem,3.5vw,1.65rem); line-height:1.2; }
+        #privacy-close { border:1px solid var(--line); border-radius:50%; background:var(--koodal-ivory); color:var(--koodal-green); width:40px; height:40px; flex:none; display:grid; place-items:center; cursor:pointer; }
+        #privacy-close svg { width:18px; height:18px; }
+        #privacy-policy .privacy-copy { padding:20px 24px 24px; color:var(--text-light); font-size:.9rem; line-height:1.65; overflow-wrap:anywhere; }
+        #privacy-policy h3 { font-family:inherit; color:var(--koodal-green); font-size:.95rem; margin:18px 0 6px; }
         #privacy-policy p { margin:0 0 10px; }
         #privacy-settings-inline { border:1px solid var(--koodal-green); color:var(--koodal-green); border-radius:10px; padding:9px 14px; background:transparent; font:inherit; font-weight:600; cursor:pointer; }
-        @media(max-width:480px) { #analytics-panel { padding:14px 16px; font-size:.85rem; } .analytics-actions { gap:8px; } .analytics-choice { flex-basis:125px; } }
-        @media print { #analytics-panel, #analytics-settings, #privacy-settings-inline { display:none !important; } }
-
+        #privacy-settings-inline:hover { background:var(--koodal-sage); }
+        @media(max-width:480px) {
+            #analytics-panel { padding:14px 15px; }
+            #privacy-policy { max-height:calc(100dvh - 32px); border-radius:16px; }
+            #privacy-policy .privacy-header { padding:16px; }
+            #privacy-policy .privacy-copy { padding:16px; }
+        }
+        @media print { #analytics-panel, #analytics-settings, #privacy-policy, #privacy-open { display:none !important; } }
     </style>
 </head>
 <body>
@@ -1995,19 +2022,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
     FOOTER
     ================================================================ -->
 
-    <section class="section section-tight section-alt" id="privacy-policy" aria-labelledby="privacy-heading">
-        <div class="container privacy-copy">
-            <h2 id="privacy-heading">Website privacy</h2>
-            <p>We want families to feel comfortable using Koodal Studio. You can read all our public resources without accepting optional analytics.</p>
-            <h3>Optional website analytics</h3>
-            <p>With your permission, Google Analytics helps us understand how people find and use this public homepage. It processes information such as browser and device details, approximate location, visits and interactions, and may use cookies to recognise returning browsers. We record general clicks to our Gumroad resources, not the content of your reflections or which condition a child may have. Our analytics code is configured without advertising personalisation or Google Signals.</p>
-            <p>Your choice is stored in your browser for up to six months. You can change it at any time. Declining or withdrawing permission stops future analytics from this page; it does not remove data previously received by Google. Review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for more information.</p>
-            <button id="privacy-settings-inline" type="button" hidden>Change analytics preference</button>
-            <h3>Parent Companion and external services</h3>
-            <p>This analytics code is only included on our public homepage, not inside the Parent Companion reflection tool. Reflections are kept on your device. Gumroad handles downloads and payments under its own privacy arrangements. This public website is hosted through GitHub Pages and uses Google Fonts; those services may receive ordinary technical request information independently of your analytics choice.</p>
-            <p>If you contact us by email, your message and email address are used to respond to your enquiry. Please avoid sending identifiable or sensitive information about a child. For privacy questions, contact <a href="mailto:hellokoodalstudio@gmail.com">hellokoodalstudio@gmail.com</a>.</p>
-        </div>
-    </section>
+
 
     <footer>
         <div class="container">
@@ -2050,8 +2065,8 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
 
             <div class="bottom">
                 <div class="legal">
-                    <a href="#privacy-policy">Privacy Policy</a>
-                    <button type="button" id="analytics-settings" hidden>Analytics settings</button>
+                    <button type="button" class="privacy-link" id="privacy-open">Privacy Policy</button>
+                    <button type="button" class="privacy-link" id="analytics-settings" hidden>Analytics settings</button>
                     <a href="terms-of-use.html">Terms of Use</a>
                     <a href="#disclaimer">Medical Disclaimer</a>
                 </div>
@@ -2162,15 +2177,35 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
     </script>
 <script>(function(){const screen=document.getElementById('guide-screen'),slides=[...screen.querySelectorAll('.guide-slide')],tabs=[...document.querySelectorAll('.guide-tab')];let current=0,start=null;function show(n){current=(n+slides.length)%slides.length;slides.forEach((el,i)=>el.hidden=i!==current);tabs.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===current)));document.getElementById('guide-title').textContent=slides[current].dataset.title;document.getElementById('guide-description').textContent=slides[current].dataset.description;document.getElementById('guide-count').textContent=(current+1)+' / '+slides.length;document.getElementById('guide-open').href=slides[current].querySelector('a').getAttribute('href');}tabs.forEach((el,i)=>el.addEventListener('click',()=>show(i)));document.getElementById('guide-prev').addEventListener('click',()=>show(current-1));document.getElementById('guide-next').addEventListener('click',()=>show(current+1));screen.addEventListener('touchstart',e=>{start=e.changedTouches[0].clientX},{passive:true});screen.addEventListener('touchend',e=>{if(start!==null){const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)show(current+(dx<0?1:-1));start=null;}},{passive:true});screen.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1));slides[current].querySelector('a').focus();}});})();</script>
 
+        <dialog id="privacy-policy" aria-labelledby="privacy-heading">
+        <header class="privacy-header">
+            <h2 id="privacy-heading">Privacy policy</h2>
+            <button id="privacy-close" type="button" aria-label="Close privacy policy" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        </header>
+        <div class="privacy-copy">
+            <p>We want families to feel comfortable using Koodal Studio. You can read all our public resources without accepting optional analytics.</p>
+            <h3>Optional website analytics</h3>
+            <p>With your permission, Google Analytics helps us understand how people find and use this public homepage. It processes information such as browser and device details, approximate location, visits and interactions, and may use cookies to recognise returning browsers. We record general clicks to our Gumroad resources, not the content of your reflections or which condition a child may have. Our analytics code is configured without advertising personalisation or Google Signals.</p>
+            <p>Your choice is stored in your browser for up to six months. You can change it at any time. Declining or withdrawing permission stops future analytics from this page; it does not remove data previously received by Google. Review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for more information.</p>
+            <button id="privacy-settings-inline" type="button" hidden>Change analytics preference</button>
+            <h3>Parent Companion and external services</h3>
+            <p>This analytics code is only included on our public homepage, not inside the Parent Companion reflection tool. Reflections are kept on your device. Gumroad handles downloads and payments under its own privacy arrangements. This public website is hosted through GitHub Pages and uses Google Fonts; those services may receive ordinary technical request information independently of your analytics choice.</p>
+            <p>If you contact us by email, your message and email address are used to respond to your enquiry. Please avoid sending identifiable or sensitive information about a child. For privacy questions, contact <a href="mailto:hellokoodalstudio@gmail.com">hellokoodalstudio@gmail.com</a>.</p>
+        </div>
+    </dialog>
+
     <aside id="analytics-panel" aria-labelledby="analytics-title" aria-describedby="analytics-description" hidden>
-        <h2 id="analytics-title" tabindex="-1">Help us improve Koodal Studio</h2>
-        <p id="analytics-description">May we use optional Google Analytics to understand visits to this public website? It may use cookies and process device and usage information. Your private reflections are not part of this tracking.</p>
-        <p><a href="#privacy-policy" id="analytics-policy-link">Read our privacy information</a></p>
+        <div class="analytics-heading">
+            <span class="privacy-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h2 id="analytics-title" tabindex="-1">Your privacy choices</h2>
+        </div>
+        <p id="analytics-description">Optional Google Analytics uses cookies, device and usage data to help improve this website. Private reflections are not tracked.</p>
         <p id="analytics-status" role="status" hidden></p>
         <div class="analytics-actions">
-            <button type="button" class="analytics-choice" id="analytics-accept">Allow analytics</button>
             <button type="button" class="analytics-choice" id="analytics-decline">Decline analytics</button>
+            <button type="button" class="analytics-choice" id="analytics-accept">Allow analytics</button>
         </div>
+        <p class="analytics-detail"><button type="button" class="privacy-link" id="analytics-policy-link">Privacy policy</button></p>
     </aside>
 
 <script>
@@ -2294,15 +2329,19 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
         }
         dismiss();
     }
+    const policy = document.getElementById('privacy-policy');
+    const openPolicy = () => { if (!policy.open) policy.showModal(); };
+    document.getElementById('privacy-open').addEventListener('click', openPolicy);
+    document.getElementById('analytics-policy-link').addEventListener('click', openPolicy);
+    document.getElementById('privacy-close').addEventListener('click', () => policy.close());
     if (!publicPage) return;
     choice = readChoice();
     settings.hidden = false;
     inline.hidden = false;
     settings.addEventListener('click', () => show(settings));
-    inline.addEventListener('click', () => show(inline));
+    inline.addEventListener('click', () => { policy.close(); show(settings); });
     document.getElementById('analytics-accept').addEventListener('click', () => select('allow'));
     document.getElementById('analytics-decline').addEventListener('click', () => select('decline'));
-    document.getElementById('analytics-policy-link').addEventListener('click', dismiss);
     // Count only general referrals to the resource store. Never send link URLs,
     // titles, search queries, text entered by a visitor or health-related labels.
     function countResource(event) {
