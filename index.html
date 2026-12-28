@@ -1274,6 +1274,18 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
         }
         @media print { #analytics-panel, #analytics-settings, #privacy-policy, #privacy-open { display:none !important; } }
     </style>
+<style id="ks-research-feature-css">
+.ks-research-feature {padding: 28px 0; background: #faf8f1;}
+.ks-research-card {display:grid;grid-template-columns: 110px 1fr;align-items:center;gap:24px;max-width:850px;margin:0 auto;padding:18px 24px 18px 18px;background:#fffcf5;border:1px solid #dfe4d7;border-radius:18px;color:inherit;text-decoration:none;box-shadow:0 7px 20px rgba(47,66,42,.06);transition:border-color .2s ease,box-shadow .2s ease;}
+.ks-research-card:hover{border-color:#89a083;box-shadow:0 9px 25px rgba(47,66,42,.10);}
+.ks-research-card:focus-visible{outline:3px solid #5a8055;outline-offset:4px;}
+.ks-research-card img{display:block;width:110px;height:auto;border-radius:11px;border:1px solid #e4e3da;}
+.ks-research-label{font-size:.72rem;font-weight:700;letter-spacing:.095em;color:#5a755a;}
+.ks-research-copy h2{font-size:clamp(1.28rem,2vw,1.9rem);line-height:1.22;margin:7px 0 5px;color:#334e37;letter-spacing:-.02em;}
+.ks-research-copy p{font-size:.95rem;margin:0 0 7px;line-height:1.5;color:#526255;}
+.ks-research-cta,.ks-research-inline{font-size:.88rem;font-weight:700;color:#355b3c;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.ks-research-feature{padding:18px 0}.ks-research-card{grid-template-columns:76px 1fr;padding:12px;gap:13px;border-radius:13px}.ks-research-card img{width:76px}.ks-research-copy h2{font-size:1.14rem}.ks-research-copy p{font-size:.83rem}.ks-research-label{font-size:.61rem}.ks-research-cta{font-size:.78rem}}
+</style>
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to main content</a>
@@ -1366,7 +1378,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                         <a href="https://koodal.gumroad.com/l/parent-companion" target="_blank" rel="noopener" class="btn-primary">Start Free<svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                         <a href="https://koodal.gumroad.com/l/parent-companion" target="_blank" rel="noopener" class="btn-secondary">Get Parent Companion — Free</a>
                     </div>
-                    <p class="hero-note">Choose $0 for the complete package, or contribute any amount. No obligation.</p><a class="guide-open" href="#parent-guides">Explore visual guides for parents ↓</a><a class="guide-open drawing-hero-link" href="#drawing-attention">Free joint attention e-book ↓</a>
+                    <p class="hero-note">Choose $0 for the complete package, or contribute any amount. No obligation.</p><a class="guide-open" href="#parent-guides">Explore visual guides for parents ↓</a><a class="guide-open drawing-hero-link" href="#drawing-attention">Free joint attention e-book ↓</a><a class="guide-open" href="research/does-more-therapy-help.html">New: Does my autistic child really need more therapy? →</a>
                 </div>
 
                 <div class="hero-illustration reveal">
@@ -1377,6 +1389,15 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
             </div>
         </div>
     </header>
+
+<section class="ks-research-feature" aria-labelledby="ks-feature-title">
+<div class="container"><a class="ks-research-card" href="research/does-more-therapy-help.html">
+<img src="image/research-001-therapy.webp" width="360" height="450" alt="Koodal Studio infographic about individualized therapy support" loading="lazy" />
+<div class="ks-research-copy"><span class="ks-research-label">RESEARCH FOR PARENTS · ARTICLE 001</span>
+<h2 id="ks-feature-title">Does my autistic child really need more therapy?</h2>
+<p>A quiet moment with building blocks, and what research tells us about choosing support that fits each child.</p>
+<span class="ks-research-cta">Read the article <span aria-hidden="true">→</span></span></div>
+</a></div></section>
 
     <!-- ================================================================
     TRUST STRIP
@@ -1799,7 +1820,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                 <div class="research-lead reveal">
                     <span class="badge badge-blue" style="display:inline-flex; margin:0 0 12px;"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1v13c3-1 6-.5 8 1 2-1.5 5-2 8-1V5c-3-1-6-.5-8 1z"/><path d="M12 6v13"/></svg> Research for Parents</span>
                     <h3>Science, in plain language.</h3>
-                    <div class="sub">Coming soon to KOODAL.</div>
+                    <div class="sub">Free educational articles for families.</div>
                 </div>
                 <div class="research-body reveal reveal-d1">
                     <p>
@@ -1813,7 +1834,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M9 15l6-6"/><path d="M8 12l-2 2a3.5 3.5 0 004.9 4.9l2-2"/><path d="M16 12l2-2a3.5 3.5 0 00-4.9-4.9l-2 2"/></svg> Original citations kept</span>
                         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></svg> Scientifically accurate</span>
                     </div>
-                    <p class="research-note">No dates. No hype. Just care.</p>
+                    <p class="research-note"><a class="ks-research-inline" href="research/does-more-therapy-help.html">Read Article 001: Does my autistic child really need more therapy? →</a></p>
                 </div>
             </div>
         </div>
