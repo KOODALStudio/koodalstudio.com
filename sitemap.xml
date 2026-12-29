@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://koodalstudio.com/</loc>
-  </url>
-  <url>
-    <loc>https://koodalstudio.com/research/does-more-therapy-help.html</loc>
-  </url>
-  <url>
-    <loc>https://koodalstudio.com/research/why-doesnt-my-child-respond-to-name.html</loc>
-  </url>
-  <url>
-    <loc>https://koodalstudio.com/research/why-does-my-child-repeat-words.html</loc>
-  </url>
+  <url><loc>https://koodalstudio.com/</loc></url>
+  <url><loc>https://koodalstudio.com/research/does-more-therapy-help.html</loc></url>
+  <url><loc>https://koodalstudio.com/research/why-doesnt-my-child-respond-to-name.html</loc></url>
+  <url><loc>https://koodalstudio.com/research/why-does-my-child-repeat-words.html</loc></url>
+  <url><loc>https://koodalstudio.com/resources/until-we-cross-the-forest.html</loc></url>
 </urlset>
