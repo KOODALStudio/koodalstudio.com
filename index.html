@@ -344,7 +344,7 @@
         }
         .nav-overlay.open { opacity: 1; pointer-events: all; }
 
-        @media (max-width: 820px) {
+        @media (max-width: 1040px) {
             .hamburger { display: flex; }
             .nav-links {
                 position: fixed; top: 0; right: -100%; width: 82%; max-width: 360px; height: 100vh;
@@ -1294,6 +1294,25 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
 @media(max-width:650px){.ks-forest-card{grid-template-columns:1fr;gap:18px}.ks-forest-cover{max-width:190px}.ks-forest-links{display:grid;grid-template-columns:1fr}}
 </style>
 
+
+<style>
+/* Video Library: a lightweight pathway, not a video player on the homepage. */
+.ks-video-feature{padding:26px 0 34px;background:#f0f4eb;border-top:1px solid #d5e0d2;border-bottom:1px solid #d5e0d2}
+.ks-video-pathway{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(22px,4vw,54px);align-items:center}
+.ks-video-pathway h2{font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.65rem);line-height:1.12;color:var(--koodal-green);margin:7px 0 12px}
+.ks-video-pathway p{color:var(--text-light);margin:0 0 18px;line-height:1.55}
+.ks-video-pathway .ks-video-kicker{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold-deep)}
+.ks-video-previews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+.ks-video-preview{display:block;background:#fffdf9;border:1px solid #d5e0d2;border-radius:13px;overflow:hidden;color:var(--koodal-green);text-decoration:none;box-shadow:0 5px 15px #2446380c}
+.ks-video-preview img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#174645}
+.ks-video-preview span{display:block;padding:10px 12px;font-size:.88rem;font-weight:650;line-height:1.4}
+.ks-video-preview:hover,.ks-video-preview:focus-visible{border-color:#8c6415}
+.ks-video-feature a:focus-visible{outline:3px solid #ae7d1e;outline-offset:4px}
+@media(max-width:1040px){#navLinks{overflow-y:auto;justify-content:flex-start;padding-top:84px;padding-bottom:28px;gap:20px}}
+@media(max-width:740px){.ks-video-pathway{grid-template-columns:1fr}.ks-video-previews{gap:10px}.ks-video-preview span{font-size:.82rem}.ks-video-feature{padding:24px 0}}
+@media(max-width:380px){.ks-video-previews{grid-template-columns:1fr}}
+</style>
+
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to main content</a>
@@ -1320,6 +1339,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                 <a href="#resources" role="menuitem">Resources</a>
                 <a href="#parent-guides" role="menuitem">Parent Guides</a>
                 <a href="#research" role="menuitem">Research</a>
+                <a href="videos.html" role="menuitem">Videos</a>
                 <a href="#philosophy" role="menuitem">Our Story</a>
                 <a href="#about" role="menuitem">About</a>
                 <a href="#contact" role="menuitem">Contact</a>
@@ -1398,6 +1418,28 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
         </div>
     </header>
 
+    <!-- Video Library: keep this homepage pathway compact as the library grows. -->
+    <section class="ks-video-feature" id="videos" aria-labelledby="ks-video-heading">
+      <div class="container ks-video-pathway">
+        <div>
+          <span class="ks-video-kicker">Watch · Learn · Connect</span>
+          <h2 id="ks-video-heading">Videos for Parents</h2>
+          <p>Short, reassuring videos with practical ideas for everyday family life. Watch at your own pace and explore our free resources.</p>
+          <a class="btn-primary" href="videos.html">Browse the Video Library <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="ks-video-previews" aria-label="Featured videos">
+          <a class="ks-video-preview" href="videos.html#joint-attention">
+            <img src="image/video-002-joint-attention.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+            <span>Building joint attention · 25 sec</span>
+          </a>
+          <a class="ks-video-preview" href="videos.html#medicine-record">
+            <img src="image/video-001-medicine-record.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+            <span>Keeping a medicine record · 25 sec</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
 <section class="ks-research-feature" id="latest-research" aria-labelledby="ks-feature-title"><div class="container"><div class="ks-feature-heading"><span class="ks-research-label">SCIENCE, IN PLAIN LANGUAGE</span><h2 id="ks-feature-title">Research for Parents</h2><p>Everyday questions, thoughtful stories and original scientific evidence.</p></div><div class="ks-feature-grid"><a class="ks-research-card" href="research/will-my-autistic-child-ever-start-talking.html"><img src="image/research-004-speech-development.webp" width="1122" height="1402" alt="" loading="lazy" /><div class="ks-research-copy"><span class="ks-research-label">ARTICLE 004</span><h3>Will my autistic child ever start talking?</h3><p>A quiet word spoken to a pet cat, and what research tells us about speech development and different ways to communicate.</p><span class="ks-research-cta">Read the article <span aria-hidden="true">→</span></span></div></a><a class="ks-research-card" href="research/why-does-my-child-repeat-words.html"><img src="image/research-003-echolalia.webp" width="1122" height="1402" alt="" loading="lazy" /><div class="ks-research-copy"><span class="ks-research-label">ARTICLE 003</span><h3>Why does my child repeat the same words again and again?</h3><p>A box of coloured pencils, a familiar phrase, and research into how repeated words can carry meaning.</p><span class="ks-research-cta">Read the article <span aria-hidden="true">→</span></span></div></a><a class="ks-research-card" href="research/why-doesnt-my-child-respond-to-name.html"><img src="image/research-002-response-to-name.webp" width="1122" height="1402" alt="" loading="lazy" /><div class="ks-research-copy"><span class="ks-research-label">ARTICLE 002</span><h3>Why doesn&#x27;t my child respond when I call their name?</h3><p>A small surprise at the kitchen door, and what brain-activity research tells us about hearing a name and responding to it.</p><span class="ks-research-cta">Read the article <span aria-hidden="true">→</span></span></div></a><a class="ks-research-card" href="research/does-more-therapy-help.html"><img src="image/research-001-therapy.webp" width="1122" height="1402" alt="" loading="lazy" /><div class="ks-research-copy"><span class="ks-research-label">ARTICLE 001</span><h3>Does my autistic child really need more therapy?</h3><p>A quiet moment with building blocks, and what research tells us about choosing support that fits each child.</p><span class="ks-research-cta">Read the article <span aria-hidden="true">→</span></span></div></a></div></div></section>
 
     <!-- ================================================================
@@ -1435,6 +1477,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                         Download the free guide
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg>
                     </a>
+                    <p><a href="videos.html#joint-attention" style="font-weight:600;color:var(--koodal-green);">Watch the 25-second video →</a></p>
                     <p class="drawing-note">Choose $0 on Gumroad. No payment is required. Voluntary contributions are welcome. For educational use; not a clinical assessment or treatment.</p>
                 </div>
             </article>
@@ -1864,6 +1907,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                     <p>A simple illustrated guide and reusable Excel workbook help parents and caregivers record medicines and clinician-agreed observations, view a summary and prepare for their next doctor visit.</p>
                     <div class="ks-forest-links">
                         <a class="ks-forest-primary" href="https://koodal.gumroad.com/l/Keeping_Track_of_Medicines" target="_blank" rel="noopener noreferrer">Download free guide &amp; Excel workbook →</a>
+                        <a class="ks-forest-secondary" href="videos.html#medicine-record">Watch the 25-second video →</a>
                     </div>
                     <p style="font-size:.9rem;margin-top:12px;">Choose $0 to download both files for free. Voluntary contributions are optional. Educational use only; follow your treating clinician’s advice and keep personal health records private.</p>
                 </div>
@@ -2097,6 +2141,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
                 <a href="#drawing-attention">Drawing Attention — Free e-book</a>
                 <a href="#resources">Resources</a>
                 <a href="#research">Research for Parents</a>
+                <a href="videos.html">Video Library</a>
             </div>
 
             <div class="col">
@@ -2241,7 +2286,7 @@ nav{padding:12px 0}.nav-links{gap:22px}.logo-mark{width:40px;height:40px}
             <p>Your choice is stored in your browser for up to six months. You can change it at any time. Declining or withdrawing permission stops future analytics from this page; it does not remove data previously received by Google. Review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for more information.</p>
             <button id="privacy-settings-inline" type="button" hidden>Change analytics preference</button>
             <h3>Parent Companion and external services</h3>
-            <p>This analytics code is only included on our public homepage, not inside the Parent Companion reflection tool. Reflections are kept on your device. Gumroad handles downloads and payments under its own privacy arrangements. This public website is hosted through GitHub Pages and uses Google Fonts; those services may receive ordinary technical request information independently of your analytics choice.</p>
+            <p>This analytics code is only included on our public homepage, not inside the Parent Companion reflection tool. Reflections are kept on your device. Gumroad handles downloads and payments under its own privacy arrangements. This public website is hosted through GitHub Pages and uses Google Fonts; those services may receive ordinary technical request information independently of your analytics choice. The Video Library loads YouTube players only when you choose to watch; YouTube then handles playback under its own privacy policy.</p>
             <p>If you contact us by email, your message and email address are used to respond to your enquiry. Please avoid sending identifiable or sensitive information about a child. For privacy questions, contact <a href="mailto:hellokoodalstudio@gmail.com">hellokoodalstudio@gmail.com</a>.</p>
         </div>
     </dialog>

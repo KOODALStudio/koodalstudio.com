@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Videos for Parents | Koodal Studio</title>
+<meta name="description" content="Short, free, practical parenting videos from Koodal Studio: shared attention, communication and organising everyday healthcare records.">
+<meta name="theme-color" content="#fbf8f2">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://koodalstudio.com/videos.html">
+<link rel="icon" type="image/png" href="image/favicon.png">
+<link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Videos for Parents | Koodal Studio">
+<meta property="og:description" content="Small moments, practical ideas and free resources for parents and caregivers.">
+<meta property="og:image" content="https://koodalstudio.com/image/video-002-joint-attention.webp">
+<meta property="og:url" content="https://koodalstudio.com/videos.html">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--ivory:#fcf9f3;--cream:#fffdf9;--sage:#e8f0ea;--green:#244638;--dark:#17281f;--muted:#526259;--gold:#8c6415;--line:#d5e0d2;--red:#b82434}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--ivory);color:var(--dark);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
+a{color:var(--green)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ae7d1e;outline-offset:4px}
+.skip{position:absolute;left:12px;top:-100px;padding:10px 14px;background:#fff;z-index:50}.skip:focus{top:10px}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+nav{max-width:1240px;margin:auto;padding:15px clamp(16px,4vw,36px);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-family:Georgia,serif;font-size:1.15rem;font-weight:700;text-decoration:none;line-height:1.1;white-space:nowrap}.brand img{width:38px;height:38px;object-fit:contain}.brand small{display:block;font-family:system-ui,sans-serif;font-size:.62rem;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-top:4px}
+.nav-links{display:flex;gap:5px 21px;flex-wrap:wrap;align-items:center}.nav-links a{display:inline-flex;align-items:center;min-height:40px;font-weight:600;font-size:.88rem;text-decoration:none}.nav-links a[aria-current]{color:var(--gold);border-bottom:2px solid #b08b35}
+.wrap{max-width:1200px;margin:auto;padding:25px clamp(16px,4vw,36px) 58px}
+.crumb{font-size:.85rem;color:var(--muted);margin:0 0 20px}
+.hero{background:var(--sage);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,5vw,51px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.kicker{color:var(--gold);font-weight:750;letter-spacing:.1em;text-transform:uppercase;font-size:.76rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green);line-height:1.15;margin:0}
+h1{font-size:clamp(2.35rem,5vw,4.1rem);margin:10px 0 15px}
+.hero p{font-size:clamp(1rem,2vw,1.15rem);color:var(--muted);max-width:680px;margin:0}
+.hero-emblem{height:110px;width:110px;border-radius:50%;background:#fffdf9;border:1px solid #c6d7c8;display:grid;place-items:center;box-shadow:0 10px 24px #24463814}
+.hero-emblem svg{width:54px;height:54px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.button{display:inline-flex;justify-content:center;align-items:center;min-height:45px;padding:10px 17px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.9rem;border:1px solid #acc2b2}
+.button.primary{background:var(--green);color:white;border-color:var(--green)}.button.secondary{background:var(--cream);color:var(--green)}
+.library-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:36px 0 19px;flex-wrap:wrap}
+.library-head h2{font-size:clamp(1.6rem,3vw,2.1rem)}.library-head p{color:var(--muted);margin:6px 0 0;font-size:.9rem}
+#search-wrap{min-width:min(280px,100%)}#search-wrap label{display:block;color:var(--muted);font-size:.8rem;font-weight:650;margin-bottom:4px}#video-search{width:100%;border:1px solid #aebfb2;background:#fffdf9;padding:10px 13px;border-radius:10px;color:var(--dark);font:inherit;min-height:44px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.video-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:19px;background:var(--cream);box-shadow:0 7px 22px #2446380b;display:flex;flex-direction:column;scroll-margin-top:18px}
+.video-card[hidden]{display:none}
+.video-card:target{outline:3px solid #ae7d1e;outline-offset:4px}
+.player{position:relative;aspect-ratio:16/9;background:#174645;width:100%;overflow:hidden}
+.video-load{display:block;padding:0;border:0;width:100%;height:100%;cursor:pointer;background:#174645;position:relative}
+.video-load:focus-visible{outline-offset:-5px}
+.video-load img{display:block;width:100%;height:100%;object-fit:contain}
+.video-load:hover img{filter:brightness(1.06)}
+.player iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.card-copy{padding:clamp(16px,3vw,24px);display:flex;flex-direction:column;flex:1;gap:10px}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-weight:700;color:var(--green);font-size:.75rem;text-transform:uppercase;letter-spacing:.055em}
+.tag{padding:4px 9px;background:var(--sage);border-radius:99px}
+.video-card h3{font-size:clamp(1.35rem,2.5vw,1.75rem)}
+.video-card p{margin:0;color:var(--muted);line-height:1.6}
+.card-actions{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.watch{font-size:.87rem;font-weight:650;display:inline-flex;align-items:center;gap:5px;min-height:44px;text-decoration:none;padding:8px 0}
+.watch:hover{text-decoration:underline}
+.play-icon{width:19px;height:14px;color:#bd2434;flex:none}
+.notice{margin-top:24px;border:1px solid #d7e1d4;background:#f0f4eb;border-radius:15px;padding:17px 21px;font-size:.88rem;color:var(--muted)}
+.notice p{margin:0 0 7px}.notice p:last-child{margin:0}
+#no-results{margin:20px 0;color:var(--muted)}
+.back{margin:27px 0 0;display:flex;gap:20px;flex-wrap:wrap;font-weight:650;font-size:.93rem}
+footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;padding:24px 16px;font-size:.86rem}
+@media(max-width:700px){nav{gap:7px}.nav-links{gap:2px 13px}.nav-links a{min-height:35px}.hero{grid-template-columns:1fr;gap:15px}.hero-emblem{display:none}.grid{grid-template-columns:1fr}.library-head{align-items:start}.wrap{padding-top:18px}.card-actions .button{flex:1}.card-actions{gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<nav aria-label="Main navigation">
+<a class="brand" href="index.html#home"><img src="image/mark.png" width="38" height="38" alt=""><span>KOODAL<small>Studio</small></span></a>
+<div class="nav-links">
+<a href="index.html#home">Home</a>
+<a href="index.html#resources">Free Resources</a>
+<a href="index.html#parent-guides">Parent Guides</a>
+<a href="index.html#research">Research</a>
+<a href="videos.html" aria-current="page">Videos</a>
+<a href="index.html#contact">Contact</a>
+</div>
+</nav>
+</header>
+<main id="main" class="wrap">
+<p class="crumb"><a href="index.html#home">Home</a> / Videos for Parents</p>
+<section class="hero" aria-labelledby="page-title">
+<div>
+<span class="kicker">Watch · Learn · Connect</span>
+<h1 id="page-title">Videos for Parents</h1>
+<p>Everyday questions, little moments and simple ideas you can try at your own pace. Explore our growing collection of short, free educational videos for parents and caregivers.</p>
+<div class="actions"><a class="button primary" href="#library">Explore the video library ↓</a><a class="button secondary" href="https://www.youtube.com/@KoodalStudioParentResources" target="_blank" rel="noopener noreferrer">Visit our YouTube channel ↗</a></div>
+</div>
+<div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><rect x="5" y="13" width="54" height="38" rx="10" fill="#c52c38"/><path d="M26 23L43 32L26 41Z" fill="white"/></svg></div>
+</section>
+<section id="library" aria-labelledby="library-title">
+<div class="library-head"><div><h2 id="library-title">Our video library</h2><p>Tap a thumbnail to load the video. A YouTube connection starts only when you choose to watch.</p></div><div id="search-wrap" hidden><label for="video-search">Find a video</label><input id="video-search" type="search" placeholder="e.g. attention, medicine" autocomplete="off"></div></div>
+<div class="grid" id="video-grid">
+<!-- FUTURE VIDEO: duplicate one article, give it a unique id, update title, thumbnail, data-video-id, watch URL and resource link. Add newest videos at the top. The player script works automatically. No homepage edits needed unless changing featured previews. -->
+<article class="video-card" id="joint-attention">
+<div class="player">
+<button class="video-load" type="button" data-video-id="4T1jw8vhU08" aria-label="Load and play: How Can I Help My Autistic Child Build Joint Attention?"><img src="image/video-002-joint-attention.webp" width="1280" height="720" alt="How can I help my child share attention? 25 second video" loading="lazy" decoding="async"></button>
+</div>
+<div class="card-copy">
+<div class="meta"><span class="tag">Communication</span><span>25 sec · English</span></div>
+<h3>How Can I Help My Autistic Child Build Joint Attention?</h3>
+<p>Follow your child's interests, notice things together, take turns and give them time. Communication can begin with a small gesture, look or smile.</p>
+<div class="card-actions"><a class="button primary" href="index.html#drawing-attention">Get the free parent guide →</a><a class="watch" href="https://www.youtube.com/watch?v=4T1jw8vhU08" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
+</div>
+</article>
+<article class="video-card" id="medicine-record">
+<div class="player">
+<button class="video-load" type="button" data-video-id="xjMWxPwcm0Q" aria-label="Load and play: Did I Give the Medicine Today?"><img src="image/video-001-medicine-record.webp" width="1280" height="720" alt="Did I give the medicine today? 25 second video" loading="lazy" decoding="async"></button>
+</div>
+<div class="card-copy">
+<div class="meta"><span class="tag">Everyday care</span><span>25 sec · English</span></div>
+<h3>Did I Give the Medicine Today?</h3>
+<p>A simple dated record helps families remember medicine doses and clinician-agreed observations, and prepare for the next healthcare appointment.</p>
+<div class="card-actions"><a class="button primary" href="index.html#medicine-record">Get the free guide &amp; Excel workbook →</a><a class="watch" href="https://www.youtube.com/watch?v=xjMWxPwcm0Q" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
+</div>
+</article>
+</div>
+<p id="no-results" role="status" hidden>No matching videos. Try a different search.</p>
+</section>
+<aside class="notice" aria-label="Educational and privacy information">
+<p>Educational resources only. Consult a qualified healthcare professional about your child's individual needs and follow your prescriber's advice. The video scenes are fictional, AI-generated illustrations.</p>
+<p>Videos use YouTube's privacy-enhanced embedded player and remain unloaded until you choose to watch. Playback connects to YouTube, which may process device and usage information under its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>. No site analytics script is included on this page.</p>
+<noscript><p>JavaScript is disabled. Use the direct Watch on YouTube links above.</p></noscript>
+</aside>
+<div class="back"><a href="index.html#home">← Back to Home</a><a href="index.html#resources">Explore free resources →</a><a href="index.html#research">Research for Parents →</a></div>
+</main>
+<footer>KOODAL STUDIO · <a href="https://koodalstudio.com/">koodalstudio.com</a> · <a href="mailto:hellokoodalstudio@gmail.com">hellokoodalstudio@gmail.com</a><br>Small moments. Stronger connections.</footer>
+<script>
+(function () {
+  'use strict';
+  const cards = Array.from(document.querySelectorAll('.video-card'));
+  const searchWrap = document.getElementById('search-wrap');
+  const search = document.getElementById('video-search');
+  const noResults = document.getElementById('no-results');
+  searchWrap.hidden = false;
+  search.addEventListener('input', function () {
+    const query = search.value.trim().toLowerCase();
+    let count = 0;
+    cards.forEach(function (card) {
+      const match = card.textContent.toLowerCase().includes(query);
+      card.hidden = !match;
+      if (match) count++;
+      else {
+        const frame = card.querySelector('iframe');
+        const template = card._playerButton;
+        if (frame && template) frame.replaceWith(template);
+      }
+    });
+    noResults.hidden = count > 0;
+  });
+  document.getElementById('video-grid').addEventListener('click', function (event) {
+    const button = event.target.closest('.video-load');
+    if (!button) return;
+    const id = button.dataset.videoId;
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+    const card = button.closest('.video-card');
+    if (!card) return;
+    card._playerButton = button;
+    const frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+    frame.title = card.querySelector('h3').textContent.trim() + ' — YouTube video player';
+    frame.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen');
+    frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    frame.allowFullscreen = true;
+    button.replaceWith(frame);
+    frame.focus();
+  });
+})();
+</script>
+</body>
+</html>
